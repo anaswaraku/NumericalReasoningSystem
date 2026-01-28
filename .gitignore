@@ -1,0 +1,16 @@
+__pycache__/
+.venv/
+
+*.pdf
+
+output/
+*.jsonl
+
+data/
+
+chapter/
+*.txt
+
+.vscode/
+
+apikey.py
